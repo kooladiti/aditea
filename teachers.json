@@ -1,0 +1,168 @@
+[
+    {
+      "id": 1,
+      "name": "Dr. Anil Sharma",
+      "age": 45,
+      "subject": "Computer Science",
+      "email": "anil.sharma@example.com",
+      "phone": "9876500001",
+      "qualification": "PhD in Computer Science",
+      "experience": "15 years",
+      "address": { "city": "Delhi", "state": "Delhi", "pincode": "110001" }
+    },
+    {
+      "id": 2,
+      "name": "Prof. Meena Gupta",
+      "age": 39,
+      "subject": "Mathematics",
+      "email": "meena.gupta@example.com",
+      "phone": "9876500002",
+      "qualification": "MSc Mathematics",
+      "experience": "12 years",
+      "address": { "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" }
+    },
+    {
+      "id": 3,
+      "name": "Mr. Rajesh Verma",
+      "age": 50,
+      "subject": "English",
+      "email": "rajesh.verma@example.com",
+      "phone": "9876500003",
+      "qualification": "MA English",
+      "experience": "20 years",
+      "address": { "city": "Lucknow", "state": "UP", "pincode": "226001" }
+    },
+    {
+      "id": 4,
+      "name": "Ms. Priya Sethi",
+      "age": 32,
+      "subject": "Web Development",
+      "email": "priya.sethi@example.com",
+      "phone": "9876500004",
+      "qualification": "MCA",
+      "experience": "7 years",
+      "address": { "city": "Mumbai", "state": "Maharashtra", "pincode": "400001" }
+    },
+    {
+      "id": 5,
+      "name": "Mr. Suresh Nair",
+      "age": 44,
+      "subject": "Data Structures",
+      "email": "suresh.nair@example.com",
+      "phone": "9876500005",
+      "qualification": "MTech Computer Science",
+      "experience": "14 years",
+      "address": { "city": "Kochi", "state": "Kerala", "pincode": "682001" }
+    },
+    {
+      "id": 6,
+      "name": "Ms. Ritu Malhotra",
+      "age": 38,
+      "subject": "Operating Systems",
+      "email": "ritu.malhotra@example.com",
+      "phone": "9876500006",
+      "qualification": "MCA",
+      "experience": "10 years",
+      "address": { "city": "Chandigarh", "state": "Punjab", "pincode": "160001" }
+    },
+    {
+      "id": 7,
+      "name": "Dr. Kavita Joshi",
+      "age": 47,
+      "subject": "Database Management",
+      "email": "kavita.joshi@example.com",
+      "phone": "9876500007",
+      "qualification": "PhD in Information Systems",
+      "experience": "18 years",
+      "address": { "city": "Indore", "state": "MP", "pincode": "452001" }
+    },
+    {
+      "id": 8,
+      "name": "Mr. Manish Saxena",
+      "age": 42,
+      "subject": "Java Programming",
+      "email": "manish.saxena@example.com",
+      "phone": "9876500008",
+      "qualification": "MTech IT",
+      "experience": "16 years",
+      "address": { "city": "Agra", "state": "UP", "pincode": "282001" }
+    },
+    {
+      "id": 9,
+      "name": "Ms. Sneha Desai",
+      "age": 33,
+      "subject": "Python Programming",
+      "email": "sneha.desai@example.com",
+      "phone": "9876500009",
+      "qualification": "MSc Computer Science",
+      "experience": "6 years",
+      "address": { "city": "Surat", "state": "Gujarat", "pincode": "395001" }
+    },
+    {
+      "id": 10,
+      "name": "Mr. Arvind Kapoor",
+      "age": 48,
+      "subject": "Computer Networks",
+      "email": "arvind.kapoor@example.com",
+      "phone": "9876500010",
+      "qualification": "MTech Networking",
+      "experience": "17 years",
+      "address": { "city": "Bhopal", "state": "MP", "pincode": "462001" }
+    },
+    {
+      "id": 11,
+      "name": "Mrs. Pooja Jain",
+      "age": 36,
+      "subject": "Software Engineering",
+      "email": "pooja.jain@example.com",
+      "phone": "9876500011",
+      "qualification": "MCA",
+      "experience": "9 years",
+      "address": { "city": "Udaipur", "state": "Rajasthan", "pincode": "313001" }
+    },
+    {
+      "id": 12,
+      "name": "Dr. Vinod Kulkarni",
+      "age": 52,
+      "subject": "Artificial Intelligence",
+      "email": "vinod.kulkarni@example.com",
+      "phone": "9876500012",
+      "qualification": "PhD in AI",
+      "experience": "22 years",
+      "address": { "city": "Pune", "state": "Maharashtra", "pincode": "411001" }
+    },
+    {
+      "id": 13,
+      "name": "Ms. Ananya Rao",
+      "age": 29,
+      "subject": "UI/UX Design",
+      "email": "ananya.rao@example.com",
+      "phone": "9876500013",
+      "qualification": "MDes",
+      "experience": "5 years",
+      "address": { "city": "Bengaluru", "state": "Karnataka", "pincode": "560001" }
+    },
+    {
+      "id": 14,
+      "name": "Mr. Harish Patel",
+      "age": 41,
+      "subject": "Cloud Computing",
+      "email": "harish.patel@example.com",
+      "phone": "9876500014",
+      "qualification": "MTech Cloud Technology",
+      "experience": "11 years",
+      "address": { "city": "Ahmedabad", "state": "Gujarat", "pincode": "380001" }
+    },
+    {
+      "id": 15,
+      "name": "Mrs. Shalini Roy",
+      "age": 35,
+      "subject": "Cyber Security",
+      "email": "shalini.roy@example.com",
+      "phone": "9876500015",
+      "qualification": "MSc Cyber Security",
+      "experience": "8 years",
+      "address": { "city": "Kolkata", "state": "West Bengal", "pincode": "700001" }
+    }
+  ]
+

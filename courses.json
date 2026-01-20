@@ -1,0 +1,122 @@
+[
+    {
+      "courseId": "C101",
+      "courseName": "Computer Fundamentals",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 1,
+      "teacherId": 1
+    },
+    {
+      "courseId": "C102",
+      "courseName": "Programming in C",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 1,
+      "teacherId": 4
+    },
+    {
+      "courseId": "C103",
+      "courseName": "Data Structures",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 2,
+      "teacherId": 5
+    },
+    {
+      "courseId": "C104",
+      "courseName": "Web Development",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 2,
+      "teacherId": 4
+    },
+    {
+      "courseId": "C105",
+      "courseName": "Object-Oriented Programming (Java)",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 3,
+      "teacherId": 8
+    },
+    {
+      "courseId": "C106",
+      "courseName": "Database Management System",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 3,
+      "teacherId": 7
+    },
+    {
+      "courseId": "C107",
+      "courseName": "Operating Systems",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 4,
+      "teacherId": 6
+    },
+    {
+      "courseId": "C108",
+      "courseName": "Computer Networks",
+      "credits": 4,
+      "department": "Computer Science",
+      "semester": 4,
+      "teacherId": 10
+    },
+    {
+      "courseId": "C109",
+      "courseName": "Python Programming",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 2,
+      "teacherId": 9
+    },
+    {
+      "courseId": "C110",
+      "courseName": "Software Engineering",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 5,
+      "teacherId": 11
+    },
+    {
+      "courseId": "C111",
+      "courseName": "Artificial Intelligence",
+      "credits": 4,
+      "department": "AI & ML",
+      "semester": 5,
+      "teacherId": 12
+    },
+    {
+      "courseId": "C112",
+      "courseName": "Cloud Computing",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 6,
+      "teacherId": 14
+    },
+    {
+      "courseId": "C113",
+      "courseName": "Cyber Security",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 6,
+      "teacherId": 15
+    },
+    {
+      "courseId": "C114",
+      "courseName": "UI/UX Design",
+      "credits": 2,
+      "department": "Design",
+      "semester": 4,
+      "teacherId": 13
+    },
+    {
+      "courseId": "C115",
+      "courseName": "Advanced Java",
+      "credits": 3,
+      "department": "Computer Science",
+      "semester": 5,
+      "teacherId": 8
+    }
+  ]

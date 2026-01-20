@@ -1,0 +1,152 @@
+[
+    {
+      "id": 1,
+      "name": "Aditi Bishnoi",
+      "age": 20,
+      "class": "BCA 2nd Year",
+      "email": "aditi.bishnoi@example.com",
+      "phone": "9876543201",
+      "address": { "city": "Delhi", "state": "Delhi", "pincode": "110001" },
+      "marks": { "math": 88, "english": 90, "computer": 95 }
+    },
+    {
+      "id": 2,
+      "name": "Rahul Mehta",
+      "age": 21,
+      "class": "BCA 2nd Year",
+      "email": "rahul.mehta@example.com",
+      "phone": "9876543202",
+      "address": { "city": "Mumbai", "state": "Maharashtra", "pincode": "400001" },
+      "marks": { "math": 78, "english": 82, "computer": 91 }
+    },
+    {
+      "id": 3,
+      "name": "Simran Kaur",
+      "age": 19,
+      "class": "BCA 1st Year",
+      "email": "simran.kaur@example.com",
+      "phone": "9876543203",
+      "address": { "city": "Chandigarh", "state": "Punjab", "pincode": "160001" },
+      "marks": { "math": 85, "english": 88, "computer": 93 }
+    },
+    {
+      "id": 4,
+      "name": "Arjun Singh",
+      "age": 22,
+      "class": "BCA 3rd Year",
+      "email": "arjun.singh@example.com",
+      "phone": "9876543204",
+      "address": { "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+      "marks": { "math": 92, "english": 80, "computer": 89 }
+    },
+    {
+      "id": 5,
+      "name": "Neha Sharma",
+      "age": 20,
+      "class": "BCA 2nd Year",
+      "email": "neha.sharma@example.com",
+      "phone": "9876543205",
+      "address": { "city": "Lucknow", "state": "UP", "pincode": "226001" },
+      "marks": { "math": 81, "english": 86, "computer": 90 }
+    },
+    {
+      "id": 6,
+      "name": "Rohan Verma",
+      "age": 19,
+      "class": "BCA 1st Year",
+      "email": "rohan.verma@example.com",
+      "phone": "9876543206",
+      "address": { "city": "Agra", "state": "UP", "pincode": "282001" },
+      "marks": { "math": 76, "english": 72, "computer": 85 }
+    },
+    {
+      "id": 7,
+      "name": "Priya Gupta",
+      "age": 21,
+      "class": "BCA 3rd Year",
+      "email": "priya.gupta@example.com",
+      "phone": "9876543207",
+      "address": { "city": "Kolkata", "state": "West Bengal", "pincode": "700001" },
+      "marks": { "math": 89, "english": 91, "computer": 94 }
+    },
+    {
+      "id": 8,
+      "name": "Manish Patel",
+      "age": 22,
+      "class": "BCA 3rd Year",
+      "email": "manish.patel@example.com",
+      "phone": "9876543208",
+      "address": { "city": "Ahmedabad", "state": "Gujarat", "pincode": "380001" },
+      "marks": { "math": 82, "english": 78, "computer": 88 }
+    },
+    {
+      "id": 9,
+      "name": "Khushi Jain",
+      "age": 20,
+      "class": "BCA 2nd Year",
+      "email": "khushi.jain@example.com",
+      "phone": "9876543209",
+      "address": { "city": "Bhopal", "state": "MP", "pincode": "462001" },
+      "marks": { "math": 91, "english": 87, "computer": 92 }
+    },
+    {
+      "id": 10,
+      "name": "Aman Yadav",
+      "age": 19,
+      "class": "BCA 1st Year",
+      "email": "aman.yadav@example.com",
+      "phone": "9876543210",
+      "address": { "city": "Patna", "state": "Bihar", "pincode": "800001" },
+      "marks": { "math": 75, "english": 79, "computer": 84 }
+    },
+    {
+      "id": 11,
+      "name": "Sanya Malhotra",
+      "age": 20,
+      "class": "BCA 2nd Year",
+      "email": "sanya.malhotra@example.com",
+      "phone": "9876543211",
+      "address": { "city": "Gurgaon", "state": "Haryana", "pincode": "122001" },
+      "marks": { "math": 90, "english": 93, "computer": 97 }
+    },
+    {
+      "id": 12,
+      "name": "Harsh Tiwari",
+      "age": 21,
+      "class": "BCA 3rd Year",
+      "email": "harsh.tiwari@example.com",
+      "phone": "9876543212",
+      "address": { "city": "Kanpur", "state": "UP", "pincode": "208001" },
+      "marks": { "math": 83, "english": 84, "computer": 90 }
+    },
+    {
+      "id": 13,
+      "name": "Ishita Roy",
+      "age": 19,
+      "class": "BCA 1st Year",
+      "email": "ishita.roy@example.com",
+      "phone": "9876543213",
+      "address": { "city": "Kolkata", "state": "West Bengal", "pincode": "700002" },
+      "marks": { "math": 87, "english": 89, "computer": 91 }
+    },
+    {
+      "id": 14,
+      "name": "Vikas Choudhary",
+      "age": 22,
+      "class": "BCA 3rd Year",
+      "email": "vikas.choudhary@example.com",
+      "phone": "9876543214",
+      "address": { "city": "Jaipur", "state": "Rajasthan", "pincode": "302002" },
+      "marks": { "math": 80, "english": 77, "computer": 86 }
+    },
+    {
+      "id": 15,
+      "name": "Meera Desai",
+      "age": 20,
+      "class": "BCA 2nd Year",
+      "email": "meera.desai@example.com",
+      "phone": "9876543215",
+      "address": { "city": "Surat", "state": "Gujarat", "pincode": "395001" },
+      "marks": { "math": 93, "english": 95, "computer": 98 }
+    }
+]
